@@ -1,0 +1,10 @@
+.journey-caption { margin: 58px 0 0; color: var(--on-dark-muted); font-size: .875rem; line-height: 1.5; }
+.journey { display: flex; align-items: flex-start; margin-top: 20px; }
+.journey-stop { display: flex; flex-direction: column; align-items: center; gap: 12px; flex: none; color: var(--on-dark); font-size: 12px; font-weight: 700; letter-spacing: .13em; }
+.journey-stop b { width: 56px; height: 56px; border: 1.5px solid var(--mint); border-radius: 50%; display: grid; place-items: center; color: var(--mint); font-size: 25px; font-weight: 400; }
+.journey-stop:last-child b { background: var(--mint); color: var(--ink); }
+.journey-stop svg { width: 120px; height: 56px; fill: none; stroke: var(--steel); stroke-width: 2.5; stroke-linecap: round; }
+.journey i { height: 2px; background: var(--mint); flex: 1; min-width: 20px; margin-top: 27px; }
+.journey-stop:first-child + i { background: none; border-top: 2px dashed var(--steel); height: 0; }
+@media (max-width: 900px) { .journey-caption { margin-top: 45px; } .journey { overflow-x: auto; margin-top: 18px; padding-bottom: 10px; } .journey-stop { font-size: 10px; letter-spacing: .1em; } .journey-stop svg { width: 75px; } .journey i { min-width: 28px; } }
+@media (max-width: 480px) { .journey { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); overflow: visible; gap: 2px; } .journey i { display: none; } .journey-stop { min-width: 0; font-size: 8px; letter-spacing: 0; gap: 8px; text-align: center; } .journey-stop b { width: 38px; height: 38px; font-size: 20px; } .journey-stop svg { width: 46px; height: 38px; } }

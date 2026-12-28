@@ -1,0 +1,4 @@
+.brand { display: flex; align-items: center; flex: none; }
+.brand img { display: block; width: 102px; height: 51px; object-fit: contain; }
+/* The monogram file is light, for dark surfaces. On light surfaces it is recoloured to ink. */
+.brand--ink img { filter: brightness(0) saturate(100%) invert(13%) sepia(14%) saturate(558%) hue-rotate(156deg) brightness(92%); }

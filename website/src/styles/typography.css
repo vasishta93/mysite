@@ -1,0 +1,8 @@
+h1, h2, h3, p { margin-top: 0; }
+h1, h2, h3 { font-family: var(--font-display); }
+h2 { font-size: clamp(3.2rem, 6vw, 5.8rem); line-height: 1; letter-spacing: -.065em; margin: 1.5rem 0 2rem; }
+h2 em { font-weight: 400; letter-spacing: -.07em; }
+/* Small caps label above a heading. Copy is typed in capitals in content; institution roles stay sentence case. */
+.eyebrow { font-size: .75rem; font-weight: 800; letter-spacing: .13em; line-height: 1.5; }
+/* Mint full stop on offer-page headings. */
+.dot { color: var(--mint); }

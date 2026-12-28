@@ -1,0 +1,6 @@
+.section { padding: clamp(5rem, 10vw, 9rem) 0; }
+.section--soft { background: var(--paper-2); }
+.section--compact { padding-block: clamp(4rem, 7vw, 6rem); }
+@media (max-width: 700px) { .section { padding-block: clamp(4rem, 10vw, 6rem); } }
+.section--tight-top { padding-top: clamp(2rem, 3vw, 3rem); }
+.section--tight-bottom { padding-bottom: clamp(2rem, 3vw, 3rem); }

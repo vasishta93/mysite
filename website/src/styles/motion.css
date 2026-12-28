@@ -1,0 +1,5 @@
+/* Last in the cascade: motion is off when the visitor asks for less. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

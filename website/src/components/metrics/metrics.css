@@ -1,0 +1,7 @@
+.metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-width: 750px; padding: 20px; border-radius: 20px; background: var(--paper); color: var(--ink); box-shadow: 0 18px 45px rgba(0, 0, 0, .22); transform: rotate(2deg); }
+.metrics > div { min-width: 0; padding: 16px; border-radius: var(--radius-sm); background: var(--paper-2); }
+.metrics > div:nth-child(2) { background: var(--mint); }
+.metrics strong { display: block; font-size: clamp(1.35rem, 2.2vw, 2.1rem); line-height: 1; letter-spacing: -.05em; overflow-wrap: anywhere; }
+.metrics span { display: block; margin-top: .5rem; font-size: .8rem; line-height: 1.4; color: var(--slate); }
+@media (max-width: 800px) { .metrics { padding: 12px; gap: 8px; border-radius: var(--radius-md); box-shadow: none; transform: none; } .metrics > div { padding: 14px 10px; } }
+@media (max-width: 700px) { .metrics { padding: 8px; gap: 6px; } .metrics > div { padding: 11px 9px; } .metrics strong { font-size: clamp(1.1rem, 5vw, 1.6rem); } .metrics span { font-size: .75rem; line-height: 1.35; } }
