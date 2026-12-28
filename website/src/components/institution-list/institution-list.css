@@ -1,0 +1,13 @@
+.institutions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 2.5rem; margin-top: 2rem; border-top: 1px solid var(--line); }
+.institution { display: grid; grid-template-columns: 68px minmax(0, 1fr); gap: 1rem; align-items: start; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+.institution-logo { width: 68px; height: 60px; display: grid; place-items: center; }
+.institution-logo img { width: 100%; height: 100%; object-fit: contain; filter: grayscale(100%); mix-blend-mode: multiply; }
+.institution-logo span { font-size: .7rem; font-weight: 800; line-height: 1.2; text-align: center; overflow-wrap: anywhere; }
+.institution .eyebrow { color: var(--text-muted); font-size: .65rem; }
+.institution h3 { font-size: 1.05rem; line-height: 1.25; margin: .4rem 0; }
+.institution p:last-child { font-size: .9rem; line-height: 1.5; color: var(--text); margin: 0; }
+@media (max-width: 900px) { .institutions { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.5rem; } }
+@media (max-width: 700px) { .institutions { grid-template-columns: 1fr; } .institution { grid-template-columns: 58px minmax(0, 1fr); } .institution-logo { width: 58px; height: 52px; } }
+/* Lines around the list (home/speaking). */
+.speaking-intro { margin: 1rem 0 0; line-height: 1.6; color: var(--text); }
+.speaking-invite { margin: 1rem 0 0; color: var(--text-muted); }

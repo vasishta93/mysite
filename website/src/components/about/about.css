@@ -1,0 +1,6 @@
+.about { display: grid; grid-template-columns: minmax(220px, .68fr) minmax(0, 1.32fr); gap: clamp(3rem, 7vw, 6rem); }
+.about-portrait img { display: block; width: 100%; height: auto; max-width: 340px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 38%; border-radius: 20px; margin-top: 2rem; }
+.about-copy h2 { margin-top: 0; letter-spacing: -.075em; }
+.about-copy p { font-size: 1.2rem; line-height: 1.7; max-width: 690px; color: var(--text); }
+.about-copy .about-location { font-size: .9rem; font-weight: 700; margin-top: 2rem; letter-spacing: .02em; }
+@media (max-width: 700px) { .about { grid-template-columns: 1fr; gap: 2rem; } .about-portrait img { max-width: none; aspect-ratio: 4 / 3; object-position: 50% 35%; margin-top: 1rem; } }

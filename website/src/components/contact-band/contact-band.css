@@ -1,0 +1,7 @@
+.contact-band { position: relative; overflow: hidden; isolation: isolate; text-align: center; color: var(--mint); background-image: radial-gradient(ellipse at 50% 120%, rgba(var(--mint-rgb), .18), transparent 55%), repeating-linear-gradient(125deg, rgba(var(--mint-rgb), .035) 0, rgba(var(--mint-rgb), .035) 1px, transparent 1px, transparent 7px); }
+.contact-band::before, .contact-band::after { content: ""; position: absolute; z-index: -1; width: min(45vw, 500px); aspect-ratio: 1; border: 1px solid rgba(var(--mint-rgb), .2); border-radius: 50%; pointer-events: none; }
+.contact-band::before { left: -18%; top: -35%; }
+.contact-band::after { right: -18%; bottom: -45%; box-shadow: 0 0 0 45px rgba(var(--mint-rgb), .035), 0 0 0 90px rgba(var(--mint-rgb), .035); }
+.contact-band h2 { font-size: clamp(4rem, 9vw, 8.5rem); margin: 1.5rem auto; }
+.contact-band p:not(.eyebrow) { font-size: 1.15rem; line-height: 1.6; max-width: 560px; margin: 0 auto 1rem; color: var(--paper); }
+.contact-band .button { margin: 1rem 0 1.5rem; }

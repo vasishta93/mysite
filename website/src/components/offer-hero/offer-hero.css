@@ -1,0 +1,8 @@
+.offer-hero { padding: calc(3rem + var(--header-h)) 0 6rem; }
+.offer-hero-back { display: inline-block; margin-bottom: 4rem; font-size: .9rem; font-weight: 700; }
+.offer-hero .eyebrow { color: var(--mint); }
+.offer-hero h1 { font-size: clamp(3.8rem, 8vw, 7.5rem); line-height: .95; letter-spacing: -.075em; max-width: 1000px; margin: 1.5rem 0 2rem; }
+.offer-hero-headline { font-size: clamp(1.5rem, 3vw, 2.3rem); font-weight: 700; letter-spacing: -.04em; max-width: 750px; }
+.offer-hero-lede { max-width: 680px; font-size: 1.15rem; line-height: 1.65; color: var(--on-dark); }
+.offer-hero .button { margin: 1rem 0; }
+@media (max-width: 800px) { .offer-hero { padding-bottom: 4rem; } .offer-hero-back { margin-bottom: 3rem; } }

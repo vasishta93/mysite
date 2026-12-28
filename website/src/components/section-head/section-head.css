@@ -1,0 +1,4 @@
+.section-head { display: flex; justify-content: space-between; align-items: end; gap: 3rem; }
+.section-head h2 { letter-spacing: -.075em; }
+.section-head > p { max-width: 320px; font-size: 1.05rem; line-height: 1.6; }
+@media (max-width: 700px) { .section-head { display: block; } .section-head > p { max-width: 100%; } }

@@ -1,0 +1,38 @@
+/* Design tokens. Every colour, font, radius and shared measure comes from here. */
+:root {
+  /* Surfaces */
+  --ink: #20262b;          /* dark surface and text on light */
+  --slate: #34444a;        /* second dark surface, dark hairlines, hover on ink */
+  --paper: #f2f4f1;        /* page background and text on dark */
+  --paper-2: #e7e9e5;      /* alternate light band, inset cells */
+  /* The accent */
+  --mint: #8df0ce;
+  --mint-hover: #b1f6de;
+  --mint-rgb: 141, 240, 206;
+  /* Text */
+  --text: #343632;         /* body copy on light */
+  --text-muted: #4a4c49;   /* captions and labels on light */
+  --on-dark: #dfe2dd;      /* body copy on dark */
+  --on-dark-muted: #c4d0cd;
+  /* Lines and graphics */
+  --line: #afb1ad;         /* hairlines on light */
+  --line-dark: #70736d;    /* hairlines on ink */
+  --steel: #70868b;        /* dot texture, inactive strokes */
+  --steel-rgb: 112, 134, 139;
+  --ink-rgb: 32, 38, 43;
+  --paper-rgb: 242, 244, 241;
+  /* Type */
+  --font-display: Manrope, Arial, sans-serif;
+  --font-body: Poppins, Arial, sans-serif;
+  /* Shape */
+  --radius-sm: 12px;       /* cells, logo plates */
+  --radius-md: 16px;       /* cards on light */
+  --radius-lg: 28px;       /* dark feature cards */
+  --radius-pill: 999px;
+  /* Layout */
+  --max: 1200px;
+  --gutter: 48px;
+  --header-h: 100px;
+}
+@media (max-width: 800px) { :root { --header-h: 78px; } }
+@media (max-width: 700px) { :root { --gutter: 20px; --radius-lg: 22px; } }

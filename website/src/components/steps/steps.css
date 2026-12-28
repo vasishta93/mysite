@@ -1,0 +1,7 @@
+.steps article { display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 20px; align-items: baseline; border-top: 1px solid var(--line-dark); padding: 1.65rem 0; }
+.steps article:last-child { border-bottom: 1px solid var(--line-dark); }
+.steps span { color: var(--mint); font-size: .8rem; font-weight: 700; letter-spacing: .1em; }
+.steps h3 { margin: 0; font-size: clamp(1.55rem, 2.5vw, 2.2rem); letter-spacing: -.055em; }
+.steps p { grid-column: 2; max-width: 42ch; margin: .55rem 0 0; color: var(--on-dark); font-size: 1rem; line-height: 1.55; }
+.steps .steps-service { margin-top: .6rem; font-size: .78rem; line-height: 1.5; font-style: italic; opacity: .8; }
+@media (max-width: 800px) { .steps article { grid-template-columns: 38px minmax(0, 1fr); column-gap: 14px; padding: 1.4rem 0; } .steps h3 { font-size: 1.65rem; } }

@@ -1,0 +1,3 @@
+.wrap { width: min(var(--max), calc(100% - 2 * var(--gutter))); margin: auto; }
+/* Dark surfaces share the ink background, the dot texture and a mint focus ring. */
+.surface-ink { --focus: var(--mint); color: var(--paper); background-color: var(--ink); }

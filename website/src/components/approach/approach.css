@@ -1,0 +1,11 @@
+.approach { padding-block: clamp(5rem, 9vw, 9rem); overflow: hidden; background-image: radial-gradient(circle, rgba(var(--steel-rgb), .24) 1px, transparent 1.2px), radial-gradient(ellipse at 8% 4%, rgba(var(--mint-rgb), .13), transparent 50%), radial-gradient(ellipse at 92% 100%, rgba(var(--steel-rgb), .16), transparent 52%); background-size: 28px 28px, 100% 100%, 100% 100%; }
+.approach > .wrap { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); column-gap: clamp(3rem, 8vw, 8rem); align-items: start; }
+.approach .section-head { display: block; }
+.approach .section-head h2 { font-size: clamp(3.7rem, 6.2vw, 6.4rem); line-height: .94; }
+.approach .section-head > p { max-width: 34ch; color: var(--on-dark); line-height: 1.65; }
+.approach-areas { grid-column: 1 / -1; margin: 4rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--line-dark); font-size: .75rem; line-height: 2; font-weight: 700; letter-spacing: .08em; }
+.approach-areas span { color: var(--mint); padding: 0 1rem; }
+.approach-next { margin: 1.5rem 0 0; line-height: 1.6; }
+.approach-next a { font-weight: 700; }
+@media (max-width: 800px) { .approach > .wrap { grid-template-columns: 1fr; gap: 2rem; } .approach .section-head h2 { font-size: clamp(3.4rem, 10vw, 5.2rem); } .approach-areas { margin-top: 1rem; } }
+@media (max-width: 700px) { .approach-areas span { padding: 0 .4rem; } }

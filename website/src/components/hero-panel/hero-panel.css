@@ -1,0 +1,16 @@
+.hero-art { position: relative; padding: 20px 8px; }
+.hero-panel { position: relative; overflow: hidden; transform: rotate(1.5deg); background: var(--mint); color: var(--ink); border-radius: 24px; min-height: 420px; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 30px 60px rgba(0, 0, 0, .33); }
+.hero-panel::before { content: ""; position: absolute; right: -110px; top: -110px; width: 360px; height: 360px; border: 1px solid rgba(var(--ink-rgb), .2); border-radius: 50%; box-shadow: 0 0 0 50px var(--mint), 0 0 0 51px rgba(var(--ink-rgb), .2), 0 0 0 100px var(--mint), 0 0 0 101px rgba(var(--ink-rgb), .2); }
+.hero-panel-top, .hero-panel-bottom { position: relative; display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; letter-spacing: .16em; }
+.hero-panel-top span:last-child { font-size: 24px; }
+.hero-panel-bottom { border-top: 1px solid rgba(var(--ink-rgb), .35); padding-top: 14px; }
+.hero-panel-main { position: relative; display: flex; flex-direction: column; gap: 6px; }
+.hero-panel-main span { font-size: 12px; font-weight: 700; letter-spacing: .16em; }
+.hero-panel-main span:nth-of-type(2) { margin-top: 14px; }
+.hero-panel-main strong { font-size: clamp(35px, 4.4vw, 64px); line-height: 1; letter-spacing: -.05em; }
+.hero-sticker { position: absolute; z-index: 2; background: var(--paper); color: var(--ink); border-radius: var(--radius-pill); padding: 9px 16px; font-size: 11px; font-weight: 800; letter-spacing: .14em; box-shadow: 0 8px 20px rgba(0, 0, 0, .27); }
+.hero-sticker:nth-of-type(1) { top: 2px; left: -14px; transform: rotate(-6deg); }
+.hero-sticker:nth-of-type(2) { top: 48%; right: -10px; transform: rotate(5deg); }
+.hero-sticker:nth-of-type(3) { bottom: 3px; left: 36px; transform: rotate(-3deg); }
+@media (max-width: 900px) { .hero-art { max-width: 560px; width: 100%; margin: auto; } }
+@media (max-width: 480px) { .hero-art { padding: 18px 8px; } .hero-panel { min-height: 330px; padding: 26px; } .hero-panel-main strong { font-size: clamp(34px, 10vw, 48px); } .hero-sticker { font-size: 9px; padding: 8px 11px; } .hero-sticker:nth-of-type(1) { left: 0; } .hero-sticker:nth-of-type(2) { right: 0; } }
